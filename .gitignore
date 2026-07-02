@@ -1,0 +1,13 @@
+# Local Claude Code settings (per-machine) — but DO keep .claude/commands/
+.claude/settings.local.json
+
+# OS noise
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Node (if a learner builds something inside here)
+node_modules/
+.next/

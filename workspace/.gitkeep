@@ -1,0 +1,8 @@
+# This is your build space.
+#
+# This is where YOU build your own course. In Module 2, Quill copies the
+# ready-made skeleton from template/ into workspace/my-course/, and from then on
+# every Practice adds or edits a real file under workspace/my-course/.
+#
+# This .gitkeep file just keeps the (otherwise empty) workspace/ folder around
+# until my-course/ shows up. You can leave it be.
